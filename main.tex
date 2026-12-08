@@ -1,3 +1,18 @@
+% =============================================================================
+% NOTE: code highlighting switch (minted vs listings) — local vs arXiv build
+% -----------------------------------------------------------------------------
+% 当前版本（arXiv 提交版）：toolbox2 代码块改用 listings 引擎（纯等宽字体，
+% 无语法高亮）。原因：minted 需要 --shell-escape 和本地 Pygments，arXiv 不支持。
+%
+% 若要在本地恢复 minted 语法高亮，请按以下步骤改回：
+%   1) 重新引入 minted 包（在 hyperref 之后）：
+%        \usepackage{minted}
+%   2) 将 toolbox2 定义改回 minted 引擎（见下方 toolbox2 处的注释）。
+%   3) 本地用 shell-escape 编译：
+%        latexmk -pdf -shell-escape main.tex
+%        （或 pdflatex -shell-escape main.tex）
+% =============================================================================
+
 %Version 3.1 December 2024
 % See section 11 of the User Manual for version history
 %
@@ -62,9 +77,24 @@
 \usepackage{listings}
 \usepackage[most]{tcolorbox}
 \usepackage{hyperref}
-\usepackage{minted}
 
-\tcbuselibrary{minted, breakable}
+\tcbuselibrary{breakable}
+% --- toolbox2：当前用 listings 引擎（arXiv 兼容）。
+%     如需本地恢复 minted 语法高亮，把下面的环境体替换为：
+%
+%   \tcbuselibrary{minted, breakable}
+%   \newtcblisting{toolbox2}[1]{
+%       colback=gray!5!white,
+%       colframe=black,
+%       fonttitle=\bfseries,
+%       title={#1},
+%       arc=2mm,
+%       breakable,
+%       listing engine=minted, % 使用 minted
+%       minted language=python, % 指定语言
+%       listing only
+%   }
+%
 \newtcblisting{toolbox2}[1]{
     colback=gray!5!white,
     colframe=black,
@@ -72,9 +102,17 @@
     title={#1},
     arc=2mm,
     breakable,
-    listing engine=minted, % 使用 minted
-    minted language=python, % 指定语言
-    listing only
+    listing only,
+    listing options={
+        basicstyle=\ttfamily\small,
+        breaklines=true,
+        columns=fullflexible,
+        keepspaces=true,
+        showstringspaces=false,
+        numbers=none,
+        frame=none,
+        literate={^}{\^{}}{1}
+    }
 }
 \tcbuselibrary{listings}
 \lstset{
@@ -190,7 +228,7 @@
 
 \begin{document}
 
-\title[Article Title]{Self-Evolving LLM Agent Security via Audited Guardrail Tool Generation}
+\title[Article Title]{Cumulative and Audited Guardrail Tool Evolution for LLM Agent Safety}
 
 %%=============================================================%%
 %% GivenName	-> \fnm{Joergen W.}
@@ -260,10 +298,12 @@ Sincere thank and appreciate to all people who have reviewed and given advice to
 of China (62576019 and 62525601) and the New Generation Artificial Intelligence-
 National Science and Technology Major Project (2025ZD0123201).
 
-\section{Data Availability}
-All data needed to evaluate the conclusions is available in \url{https://github.com/simonsshoot/EVOLVE/}.
-\section{Code Availability}
-Full source codes needed to evaluate the conclusions is available in \url{https://github.com/simonsshoot/EVOLVE/}.
+% \section{Data Availability}
+% All data needed to evaluate the conclusions is available in \url{https://github.com/simonsshoot/EVOLVE/}.
+% \section{Code Availability}
+% Full source codes needed to evaluate the conclusions is available in \url{https://github.com/simonsshoot/EVOLVE/}.
+\section{Author Contribution}
+X.Y., A.L., and X.L. conceived the study and designed the overall research plan. X.Y. proposed and implemented the EVOLVE framework, including the generation, reuse, audit, and refinement stages, built the risk knowledge and guardrail tool libraries, conducted the main experiments across the three benchmarks and four backbone LLMs, and performed the ablation and evolution-process analyses. A.L. supervised the project, refined the problem formulation and the self-evolving guardrail methodology, and guided the design of the evaluation protocol. S.L. contributed to the safety-auditing design and the robustness evaluation under perturbed inputs, and helped analyse the failure cases. Z.Y. implemented the embodied experiments in the AI2THOR simulation environment and curated the corresponding unsafe task scenarios. L.W. carried out the real-world validation on the 6-DoF robotic arm, including task construction, deployment, and result recording. J.W. contributed to the baseline reproduction, the domain-level evaluation on RJudge, and the cost and efficiency analyses. X.L. and D.T. provided overall guidance on the research direction, methodological soundness, and positioning of the work. X.Y. wrote the initial manuscript and prepared all figures and tables; A.L., S.L., X.L., and D.T. revised the manuscript. All authors discussed the results, provided critical feedback, and approved the final version of the manuscript.
 \newpage
 \bibliography{reference}
 \newpage

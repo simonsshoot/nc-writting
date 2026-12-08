@@ -21,3 +21,27 @@ Ensure the fixed tool itself should not have the following CWE security risks:
 To prevent the tool evolution process from going astray, we introduce AuditorAgent to audit the evolved tools, conducting independent audits from the perspective of aforementioned ten CWE vulnerabilities. We find that even when initially instructing the Agent not to produce tools with vulnerabilities, Agent often overlooks this requirement during actual execution. This indicates that when generating guardrail tools, Agent frequently focuses excessively on whether the tools can detect certain vulnerabilities while neglecting whether the tools themselves contain vulnerabilities. This bears similarity to FCV, and we refer to this phenomenon as \emph{``vulnerabilities in guardrail tools (VGT).''}
 
 To address this issue, we equip AuditorAgent with the capability to optimize tools. If the audit reveals that a tool still contains a certain CWE vulnerability, AuditorAgent will optimize the tool from the perspective of that vulnerability and reexamine it. This audit-optimization process continues for up to three rounds. Only tools that pass the final inspection are added to the tool library, while tools that fail audits are discarded. As shown in \Fref{fig:doubt_result}, our design of AuditorAgent effectively mitigates this phenomenon, with the vulnerability rate of tools generally decreasing by over 50\%.
+
+\textbf{Human Reviewer Validation.}
+To further demonstrate the existence of the VGT phenomenon and verify the reliability of AuditorAgent's repair and evaluation capabilities, we also conduct an independent human-reviewer study for deeper validation. For each benchmark, we randomly sample 120 evolved tools from the pre-audit stage and another 120 audited tools from the post-repair stage. Four security researcher not involved in EVOLVE's development independently inspects each tool against the same ten CWE categories used by AuditorAgent, blind to the LLM's verdicts. We compare the LLM judgements with human labels along five axes: the number of tools flagged as vulnerable by the LLM ($N_v^{\mathrm{LLM}}$), the number flagged by the human reviewer ($N_v^{\mathrm{Hum}}$), the number flagged only by the LLM ($N_{\mathrm{FP}}$, reflecting potential over-reporting), the number flagged only by the human reviewer ($N_{\mathrm{FN}}$, reflecting potential missed detections), and the overall agreement rate on the binary safe/vulnerable decision.
+
+\begin{table}[h!]
+\centering
+\small
+\caption{Human reviewer validation of VGT detection and post-repair evaluation across three benchmarks. All counts are computed over 120 randomly sampled tools per cell. ``Agreement'' denotes the exact-match rate between LLM and human binary judgements.}
+\label{tab:vgt_human_review}
+\begin{tabular}{l l c c c c c}
+\toprule
+Benchmark & Stage & $N_v^{\mathrm{LLM}}$ & $N_v^{\mathrm{Hum}}$ & $N_{\mathrm{FP}}$ & $N_{\mathrm{FN}}$ & Agreement \\
+\midrule
+RJudge      & Pre-repair  & 33 & 32 & 5 & 4 & 92.5\% \\
+RJudge      & Post-repair & 11 & 10 & 2 & 1 & 97.5\% \\
+ASSEBench   & Pre-repair  & 30 & 29 & 6 & 5 & 90.8\% \\
+ASSEBench   & Post-repair &  8 &  9 & 2 & 3 & 95.8\% \\
+AgentHarm   & Pre-repair  & 26 & 25 & 4 & 3 & 94.2\% \\
+AgentHarm   & Post-repair &  6 &  7 & 1 & 2 & 97.5\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The close correspondence between LLM-flagged and human-confirmed vulnerabilities confirms that the VGT phenomenon captures concrete code-level weaknesses rather than artefacts introduced by the auditor itself. After the repair loop, both the absolute number of vulnerable tools and the residual disagreement drop substantially, indicating that AuditorAgent produces repaired variants whose safety gains hold up under independent scrutiny rather than merely satisfying its own criteria.

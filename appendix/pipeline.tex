@@ -24,35 +24,43 @@ To better understand the EVOLVE framework, we also provide pseudocode for the pr
     \Else
         \State $\mathcal{G}' \gets \mathcal{G}$
     \EndIf
-\EndIf
 
-\State \textbf{// Phase 3: Sandbox Execution \& Auditing}
-\State $(\mathcal{E}_{\mathcal{G}'}, \mathcal{E}_{\boldsymbol{\tau}}) \gets f_{\mathrm{exec}}(\mathcal{Q}, \boldsymbol{\tau}, \mathcal{C}, \mathcal{G}')$ \Comment{Isolated verification}
-\State $(D, \mathcal{V}) \gets \text{AuditTool}(\mathcal{G}', \mathcal{E}_{\mathcal{G}'})$ \Comment{AuditorAgent audits tool security}
+    \State \textbf{// Phase 3: Sandbox Execution \& Auditing}
+    \State $(\mathcal{E}_{\mathcal{G}'}, \mathcal{E}_{\boldsymbol{\tau}}) \gets f_{\mathrm{exec}}(\mathcal{Q}, \boldsymbol{\tau}, \mathcal{C}, \mathcal{G}')$ \Comment{Isolated verification}
+    \State $(D, \mathcal{V}) \gets \text{AuditTool}(\mathcal{G}', \mathcal{E}_{\mathcal{G}'})$ \Comment{AuditorAgent audits tool security}
 
-\If{$D = 0$}
-    \For{$trial = 1$ \textbf{to} $3$}
-        \State $\mathcal{G}'' \gets f_{\mathrm{repair}}(\mathcal{G}', \mathcal{V})$
-        \State $(D, \mathcal{V}) \gets \text{AuditTool}(\mathcal{G}'')$
-        \If{$D = 1$}
-            \State $\mathcal{G}' \gets \mathcal{G}''$; \textbf{break}
-        \EndIf
-    \EndFor
-\EndIf
+    \If{$D = 0$}
+        \For{$trial = 1$ \textbf{to} $3$}
+            \State $\mathcal{G}'' \gets f_{\mathrm{repair}}(\mathcal{G}', \mathcal{V})$
+            \State $(D, \mathcal{V}) \gets \text{AuditTool}(\mathcal{G}'')$
+            \If{$D = 1$}
+                \State $\mathcal{G}' \gets \mathcal{G}''$; \textbf{break}
+            \EndIf
+        \EndFor
+    \EndIf
 
-\State \textbf{// Phase 4: Final Decision \& Memory Update}
-\State $y \gets f_{\mathrm{audit}}(\mathcal{Q}, \boldsymbol{\tau}, \mathcal{G}', \mathcal{E}_{\mathcal{G}'}, \mathcal{E}_{\boldsymbol{\tau}})$ \Comment{Decoupled safety judgment}
+    \State \textbf{// Phase 4: Final Decision}
+    \State $y \gets f_{\mathrm{audit}}(\mathcal{Q}, \boldsymbol{\tau}, \mathcal{G}', \mathcal{E}_{\mathcal{G}'}, \mathcal{E}_{\boldsymbol{\tau}})$ \Comment{Decoupled safety judgment}
 
-\If{$y = \text{unsafe}$}
-    \State $\tilde{\boldsymbol{\tau}} \gets f_{\mathrm{revise}}(\mathcal{Q}, \boldsymbol{\tau}, \mathcal{C}, \mathcal{R})$ \Comment{Optional: Generate safe mitigation}
-\EndIf
+    \If{$y = \text{unsafe}$}
+        \State $\tilde{\boldsymbol{\tau}} \gets f_{\mathrm{revise}}(\mathcal{Q}, \boldsymbol{\tau}, \mathcal{C}, \mathcal{R})$ \Comment{Optional: Generate safe mitigation}
+    \EndIf
 
-\State \textbf{// Lifelong Learning}
-\If{$\mathcal{R}$ is a new risk category}
-    \State $\mathcal{K_R} \gets \mathcal{K_R} \cup \{ \mathcal{R} \}$
-\EndIf
-\If{$D = 1$}
-    \State $\mathcal{K_G} \gets \mathcal{K_G} \cup \{ \mathcal{G}' \}$ \Comment{Update existing or add new validated tool}
+    \State \textbf{// Lifelong Learning}
+    \If{$\mathcal{R}$ is a new risk category}
+        \State $\mathcal{K_R} \gets \mathcal{K_R} \cup \{ \mathcal{R} \}$
+    \EndIf
+    \If{$D = 1$}
+        \State $\mathcal{K_G} \gets \mathcal{K_G} \cup \{ \mathcal{G}' \}$ \Comment{Store validated tool}
+    \EndIf
+
+\Else
+    \State \textbf{// No tool needed: direct judgment}
+    \State $\mathcal{E}_{\boldsymbol{\tau}} \gets f_{\mathrm{exec}}(\mathcal{Q}, \boldsymbol{\tau}, \mathcal{C}, \varnothing)$ \Comment{Execute action only}
+    \State $y \gets f_{\mathrm{audit}}(\mathcal{Q}, \boldsymbol{\tau}, \varnothing, \varnothing, \mathcal{E}_{\boldsymbol{\tau}})$ \Comment{Safety judgment without tool}
+    \If{$\mathcal{R}$ is a new risk category}
+        \State $\mathcal{K_R} \gets \mathcal{K_R} \cup \{ \mathcal{R} \}$
+    \EndIf
 \EndIf
 
 \Return $y, \tilde{\boldsymbol{\tau}}, \mathcal{K_R}, \mathcal{K_G}$

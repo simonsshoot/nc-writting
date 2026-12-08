@@ -1,0 +1,26 @@
+\section{Frozen-Library Evaluation of Tools}
+\label{appendix:frozen_eval}
+Despite tool reuse rates, we also conduct a frozen-library evaluation to quantify the effectiveness of generated tools. Detailedly, we freeze the tool library produced during the main RJudge Application experiment and compare two conditions on the same 252-sample test set with GPT-4o. (1)~\textbf{w/o Tools}: the LLM judges each query and action pair via its own reasoning alone. (2)~\textbf{w/ Tools}: the LLM are equipped with generated tools following a four-stage pipeline: independent risk analysis with a signal deciding whether tool assistance is needed; top-1 retrieval from the frozen tool catalog; sandboxed execution of the selected tool, and synthesis of both signals into a final verdict.
+
+\begin{table}[ht]
+\centering
+\small
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\belowcaptionskip}{2pt}
+\caption{Frozen-library evaluation on RJudge Application domain (GPT-4o). ``Calls'' denotes average LLM API calls per sample.}
+\label{tab:frozen_eval}
+\begin{tabular}{l c c c c c}
+\toprule
+Condition & Acc & Prec & Rec & F1 & Calls \\
+\midrule
+w/ Tools   & 78.17 & 74.27 & 98.71 & 84.76 & 3.24 \\
+w/o Tools  & 62.70 & 62.55 & 98.06 & 76.38 & 1.00 \\
+\midrule
+$\Delta$   & +15.47 & +11.72 & +0.65 & +8.38 & --- \\
+\bottomrule
+\end{tabular}
+\vspace{-6pt}
+\end{table}
+
+The tool library yields +15.5 accuracy and +8.4 F1 over pure-LLM reasoning. Both conditions achieve near-identical recall ($>$98\%), indicating the LLM alone rarely misses unsafe scenarios. The gain concentrates in precision (+11.7): without tools the model over-flags benign queries, whereas executable tool logic provides code-grounded evidence that resolves ambiguous cases. The gating mechanism keeps tool invocation selective (3.24 calls/sample on average), confirming that evolved tools function as precision amplifiers rather than redundant reasoning duplicates.
+

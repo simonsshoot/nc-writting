@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.19)  30 JUN 2026 16:12
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.19)  2 NOV 2026 12:26
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -934,97 +934,20 @@ File: tikzlibraryfadings.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 File: pgflibraryfadings.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbposter.code.tex
 Library (tcolorbox): 'tcbposter.code.tex' version '6.9.0'
-)) (/usr/local/texlive/2026/texmf-dist/tex/latex/minted/minted.sty
-Package: minted 2026/03/03 v3.8.0 Yet another Pygments shim for LaTeX
- (/usr/local/texlive/2026/texmf-dist/tex/generic/catchfile/catchfile.sty
-Package: catchfile 2019/12/09 v1.8 Catch the contents of a file (HO)
- (/usr/local/texlive/2026/texmf-dist/tex/generic/etexcmds/etexcmds.sty
-Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
-)) (/usr/local/texlive/2026/texmf-dist/tex/latex/fvextra/fvextra.sty
-Package: fvextra 2026/02/25 v1.14.0 fvextra - extensions and patches for fancyvrb
- (/usr/local/texlive/2026/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty
-Package: fancyvrb 2025/07/28 4.6 verbatim text (tvz,hv)
-\FV@CodeLineNo=\count383
-\FV@InFile=\read4
-\FV@TabBox=\box104
-\c@FancyVerbLine=\count384
-\FV@StepNumber=\count385
-\FV@OutFile=\write4
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/upquote/upquote.sty
-Package: upquote 2012/04/19 v1.3 upright-quote and grave-accent glyphs in verbatim
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/lineno/lineno.sty
-Package: lineno 2026/03/08 line numbers on paragraphs v5.9
-\linenopenalty=\count386
-\output=\toks55
-\linenoprevgraf=\count387
-\linenumbersep=\dimen339
-\linenumberwidth=\dimen340
-\c@linenumber=\count388
-\c@pagewiselinenumber=\count389
-\c@LN@truepage=\count390
-\c@internallinenumber=\count391
-\c@internallinenumbers=\count392
-\quotelinenumbersep=\dimen341
-\bframerule=\dimen342
-\bframesep=\dimen343
-\bframebox=\box105
-\@LN@amsmath@ams@eqpen=\count393
-)
-\c@FancyVerbWriteLine=\count394
-\c@FancyVerbBufferLine=\count395
-\c@FV@TrueTabGroupLevel=\count396
-\c@FV@TrueTabCounter=\count397
-\FV@TabBox@Group=\box106
-\FV@bgcolorstructbox=\box107
-\FV@TmpLength=\skip75
-\c@FV@HighlightLinesStart=\count398
-\c@FV@HighlightLinesStop=\count399
-\FV@LoopCount=\count400
-\FV@NCharsBox=\box108
-\FV@BreakIndent=\dimen344
-\FV@BreakIndentNChars=\count401
-\FV@BreakSymbolSepLeft=\dimen345
-\FV@BreakSymbolSepLeftNChars=\count402
-\FV@BreakSymbolSepRight=\dimen346
-\FV@BreakSymbolSepRightNChars=\count403
-\FV@BreakSymbolIndentLeft=\dimen347
-\FV@BreakSymbolIndentLeftNChars=\count404
-\FV@BreakSymbolIndentRight=\dimen348
-\FV@BreakSymbolIndentRightNChars=\count405
-\c@FancyVerbLineBreakLast=\count406
-\FV@LineBox=\box109
-\FV@LineIndentBox=\box110
-\c@FV@BreakBufferDepth=\count407
-\FV@LineWidth=\dimen349
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/latex2pydata/latex2pydata.sty
-Package: latex2pydata 2026/02/25 v0.7.0 latex2pydata - write data to file in Python literal format
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/pgfopts/pgfopts.sty
-Package: pgfopts 2014/07/10 v2.1a LaTeX package options with pgfkeys
-\pgfopts@list@add@a@toks=\toks56
-\pgfopts@list@add@b@toks=\toks57
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/tools/shellesc.sty
-Package: shellesc 2023/07/08 v1.0d unified shell escape interface for LaTeX
-Package shellesc Info: Restricted shell escape enabled on input line 77.
-)
-\c@minted@FancyVerbLineTemp=\count408
-\@float@every@listing=\toks58
-\c@listing=\count409
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/tcolorbox/tcbminted.code.tex
-Library (tcolorbox): 'tcbminted.code.tex' version '6.9.0'
-)
-\c@theorem=\count410
-\c@example=\count411
-\c@remark=\count412
-\c@definition=\count413
+))
+\c@theorem=\count383
+\c@example=\count384
+\c@remark=\count385
+\c@definition=\count386
  (/usr/local/texlive/2026/texmf-dist/tex/latex/footmisc/footmisc.sty
 Package: footmisc 2025/05/09 v7.0b a miscellany of footnote facilities
-\FN@temptoken=\toks59
-\footnotemargin=\dimen350
+\FN@temptoken=\toks55
+\footnotemargin=\dimen339
  (/usr/local/texlive/2026/texmf-dist/tex/latex/bigfoot/perpage.sty
 Package: perpage 2014/10/25 2.0 Reset/sort counters per page
-\c@abspage=\count414
+\c@abspage=\count387
 )
-\c@pp@a@footnote=\count415
+\c@pp@a@footnote=\count388
 Package footmisc Info: Declaring symbol style bringhurst on input line 549.
 Package footmisc Info: Declaring symbol style chicago on input line 557.
 Package footmisc Info: Declaring symbol style wiley on input line 566.
@@ -1032,31 +955,31 @@ Package footmisc Info: Declaring symbol style lamport-robust on input line 577.
 Package footmisc Info: Declaring symbol style lamport* on input line 597.
 Package footmisc Info: Declaring symbol style lamport*-robust on input line 618.
 )
-Package footmisc Info: Declaring symbol style circled on input line 157.
+Package footmisc Info: Declaring symbol style circled on input line 195.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count416
+\l__color_backend_stack_int=\count389
 ) (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 191.
-LaTeX Font Info:    ... okay on input line 191.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 191.
-LaTeX Font Info:    ... okay on input line 191.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 191.
-LaTeX Font Info:    ... okay on input line 191.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 191.
-LaTeX Font Info:    ... okay on input line 191.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 191.
-LaTeX Font Info:    ... okay on input line 191.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 191.
-LaTeX Font Info:    ... okay on input line 191.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 191.
-LaTeX Font Info:    ... okay on input line 191.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 191.
-LaTeX Font Info:    ... okay on input line 191.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 191.
-LaTeX Font Info:    ... okay on input line 191.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 229.
+LaTeX Font Info:    ... okay on input line 229.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 229.
+LaTeX Font Info:    ... okay on input line 229.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 229.
+LaTeX Font Info:    ... okay on input line 229.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 229.
+LaTeX Font Info:    ... okay on input line 229.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 229.
+LaTeX Font Info:    ... okay on input line 229.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 229.
+LaTeX Font Info:    ... okay on input line 229.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 229.
+LaTeX Font Info:    ... okay on input line 229.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 229.
+LaTeX Font Info:    ... okay on input line 229.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 229.
+LaTeX Font Info:    ... okay on input line 229.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1095,65 +1018,65 @@ LaTeX Font Info:    ... okay on input line 191.
 
 (/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count417
-\scratchdimen=\dimen351
-\scratchbox=\box111
-\nofMPsegments=\count418
-\nofMParguments=\count419
-\everyMPshowfont=\toks60
-\MPscratchCnt=\count420
-\MPscratchDim=\dimen352
-\MPnumerator=\count421
-\makeMPintoPDFobject=\count422
-\everyMPtoPDFconversion=\toks61
+\scratchcounter=\count390
+\scratchdimen=\dimen340
+\scratchbox=\box104
+\nofMPsegments=\count391
+\nofMParguments=\count392
+\everyMPshowfont=\toks56
+\MPscratchCnt=\count393
+\MPscratchDim=\dimen341
+\MPnumerator=\count394
+\makeMPintoPDFobject=\count395
+\everyMPtoPDFconversion=\toks57
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-LaTeX Info: Redefining \S on input line 191.
-LaTeX Font Info:    Redeclaring symbol font `AMSa' on input line 191.
+LaTeX Info: Redefining \S on input line 229.
+LaTeX Font Info:    Redeclaring symbol font `AMSa' on input line 229.
 LaTeX Font Info:    Overwriting symbol font `AMSa' in version `normal'
-(Font)                  U/msa/m/n --> U/msa/m/n on input line 191.
+(Font)                  U/msa/m/n --> U/msa/m/n on input line 229.
 LaTeX Font Info:    Overwriting symbol font `AMSa' in version `bold'
-(Font)                  U/msa/m/n --> U/msa/m/n on input line 191.
-Package hyperref Info: Link coloring ON on input line 191.
+(Font)                  U/msa/m/n --> U/msa/m/n on input line 229.
+Package hyperref Info: Link coloring ON on input line 229.
  (./main.out) (./main.out)
-\@outlinefile=\write5
-\openout5 = `main.out'.
+\@outlinefile=\write4
+\openout4 = `main.out'.
 
-\c@lstlisting=\count423
+\c@lstlisting=\count396
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
-\inpenc@prehook=\toks62
-\inpenc@posthook=\toks63
+\inpenc@prehook=\toks58
+\inpenc@posthook=\toks59
 ) (./sections/abs.tex)
-LaTeX Font Info:    Calculating math sizes for size <12.045> on input line 236.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 236.
+LaTeX Font Info:    Calculating math sizes for size <12.045> on input line 274.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 274.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 236.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 274.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 236.
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 274.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/jknapltx/ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
 
 LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <8.43146> not available
-(Font)              size <8> substituted on input line 236.
+(Font)              size <8> substituted on input line 274.
 
-LaTeX Font Info:    Calculating math sizes for size <11.04124> on input line 236.
+LaTeX Font Info:    Calculating math sizes for size <11.04124> on input line 274.
 
 LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <5.52061> not available
-(Font)              size <6> substituted on input line 236.
+(Font)              size <6> substituted on input line 274.
 
-LaTeX Font Info:    Calculating math sizes for size <10.03749> on input line 236.
+LaTeX Font Info:    Calculating math sizes for size <10.03749> on input line 274.
 (./sections/intros.tex
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
@@ -1167,7 +1090,7 @@ Underfull \hbox (badness 6316) in paragraph at lines 37--38
 []\OT1/cmr/m/n/10 Extensive exper-i-ments across 3 agent safety bench-marks (RJudge [[]],
  []
 
-<code/framework.pdf, id=217, 1091.07625pt x 508.90125pt>
+<code/framework.pdf, id=221, 1091.07625pt x 508.90125pt>
 File: code/framework.pdf Graphic file (type pdf)
 <use code/framework.pdf>
 Package pdftex.def Info: code/framework.pdf  used on input line 52.
@@ -1175,106 +1098,116 @@ Package pdftex.def Info: code/framework.pdf  used on input line 52.
 ) (./sections/results.tex
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [3{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc} <./code/framework.pdf>]
-<code/main_results1.pdf, id=444, 851.92406pt x 727.48038pt>
+ [3 <./code/framework.pdf>]
+<code/main_results1.pdf, id=447, 851.92406pt x 727.48038pt>
 File: code/main_results1.pdf Graphic file (type pdf)
 <use code/main_results1.pdf>
-Package pdftex.def Info: code/main_results1.pdf  used on input line 23.
+Package pdftex.def Info: code/main_results1.pdf  used on input line 24.
 (pdftex.def)             Requested size: 372.0pt x 317.66136pt.
-<code/detail_domains_bar.pdf, id=445, 371.13596pt x 214.98236pt>
+<code/detail_domains_bar.pdf, id=448, 371.13596pt x 214.98236pt>
 File: code/detail_domains_bar.pdf Graphic file (type pdf)
 <use code/detail_domains_bar.pdf>
-Package pdftex.def Info: code/detail_domains_bar.pdf  used on input line 32.
+Package pdftex.def Info: code/detail_domains_bar.pdf  used on input line 33.
 (pdftex.def)             Requested size: 178.55841pt x 103.43309pt.
-<code/ablation_study_bar.pdf, id=446, 371.13596pt x 214.8412pt>
+<code/ablation_study_bar.pdf, id=449, 371.13596pt x 214.8412pt>
 File: code/ablation_study_bar.pdf Graphic file (type pdf)
 <use code/ablation_study_bar.pdf>
-Package pdftex.def Info: code/ablation_study_bar.pdf  used on input line 39.
+Package pdftex.def Info: code/ablation_study_bar.pdf  used on input line 40.
 (pdftex.def)             Requested size: 178.55841pt x 103.36517pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [4]
+ [4{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [5 <./code/main_results1.pdf> <./code/detail_domains_bar.pdf> <./code/ablation_study_bar.pdf>]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [6]
-<code/evolution_process.pdf, id=521, 1416.64511pt x 296.35468pt>
+<code/evolution_process.pdf, id=526, 1453.83104pt x 311.96503pt>
 File: code/evolution_process.pdf Graphic file (type pdf)
 <use code/evolution_process.pdf>
-Package pdftex.def Info: code/evolution_process.pdf  used on input line 100.
-(pdftex.def)             Requested size: 372.0pt x 77.81914pt.
-<code/ai2thor1.png, id=524, 660.066pt x 227.4096pt>
-File: code/ai2thor1.png Graphic file (type png)
-<use code/ai2thor1.png>
-Package pdftex.def Info: code/ai2thor1.png  used on input line 116.
-(pdftex.def)             Requested size: 334.79773pt x 115.34581pt.
-<code/ai2thor2.png, id=526, 660.066pt x 224.5188pt>
-File: code/ai2thor2.png Graphic file (type png)
-<use code/ai2thor2.png>
-Package pdftex.def Info: code/ai2thor2.png  used on input line 123.
-(pdftex.def)             Requested size: 334.79773pt x 113.87955pt.
-<code/ai2thor3.png, id=527, 660.066pt x 225.4824pt>
-File: code/ai2thor3.png Graphic file (type png)
-<use code/ai2thor3.png>
-Package pdftex.def Info: code/ai2thor3.png  used on input line 130.
-(pdftex.def)             Requested size: 334.79773pt x 114.3683pt.
+Package pdftex.def Info: code/evolution_process.pdf  used on input line 103.
+(pdftex.def)             Requested size: 372.0pt x 79.82373pt.
+<code/evolution_process_easy_hard.pdf, id=527, 1453.83104pt x 311.96503pt>
+File: code/evolution_process_easy_hard.pdf Graphic file (type pdf)
+<use code/evolution_process_easy_hard.pdf>
+Package pdftex.def Info: code/evolution_process_easy_hard.pdf  used on input line 110.
+(pdftex.def)             Requested size: 372.0pt x 79.82373pt.
+<code/evolution_process_shuffle.pdf, id=528, 1453.83104pt x 311.96503pt>
+File: code/evolution_process_shuffle.pdf Graphic file (type pdf)
+<use code/evolution_process_shuffle.pdf>
+Package pdftex.def Info: code/evolution_process_shuffle.pdf  used on input line 117.
+(pdftex.def)             Requested size: 372.0pt x 79.82373pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [7 <./code/evolution_process.pdf>]
-<code/attack_result.pdf, id=630, 1112.6396pt x 254.38902pt>
+ [7]
+<code/ai2thor1.png, id=540, 660.066pt x 227.4096pt>
+File: code/ai2thor1.png Graphic file (type png)
+<use code/ai2thor1.png>
+Package pdftex.def Info: code/ai2thor1.png  used on input line 138.
+(pdftex.def)             Requested size: 334.79773pt x 115.34581pt.
+<code/ai2thor2.png, id=542, 660.066pt x 224.5188pt>
+File: code/ai2thor2.png Graphic file (type png)
+<use code/ai2thor2.png>
+Package pdftex.def Info: code/ai2thor2.png  used on input line 145.
+(pdftex.def)             Requested size: 334.79773pt x 113.87955pt.
+<code/ai2thor3.png, id=543, 660.066pt x 225.4824pt>
+File: code/ai2thor3.png Graphic file (type png)
+<use code/ai2thor3.png>
+Package pdftex.def Info: code/ai2thor3.png  used on input line 152.
+(pdftex.def)             Requested size: 334.79773pt x 114.3683pt.
+<code/attack_result.pdf, id=549, 1112.6396pt x 254.38902pt>
 File: code/attack_result.pdf Graphic file (type pdf)
 <use code/attack_result.pdf>
-Package pdftex.def Info: code/attack_result.pdf  used on input line 179.
+Package pdftex.def Info: code/attack_result.pdf  used on input line 201.
 (pdftex.def)             Requested size: 364.55841pt x 83.35085pt.
-<code/temp_reuse_result.pdf, id=631, 745.66139pt x 377.59091pt>
+<code/temp_reuse_result.pdf, id=550, 745.66139pt x 377.59091pt>
 File: code/temp_reuse_result.pdf Graphic file (type pdf)
 <use code/temp_reuse_result.pdf>
-Package pdftex.def Info: code/temp_reuse_result.pdf  used on input line 188.
+Package pdftex.def Info: code/temp_reuse_result.pdf  used on input line 210.
 (pdftex.def)             Requested size: 364.55841pt x 184.60632pt.
-<code/doubt_result.pdf, id=632, 737.88232pt x 203.00392pt>
+<code/doubt_result.pdf, id=551, 737.88232pt x 203.00392pt>
 File: code/doubt_result.pdf Graphic file (type pdf)
 <use code/doubt_result.pdf>
-Package pdftex.def Info: code/doubt_result.pdf  used on input line 197.
+Package pdftex.def Info: code/doubt_result.pdf  used on input line 219.
 (pdftex.def)             Requested size: 364.55841pt x 100.29674pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [8]
+ [8 <./code/evolution_process.pdf> <./code/evolution_process_easy_hard.pdf> <./code/evolution_process_shuffle.pdf>]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [9 <./code/ai2thor1.png> <./code/ai2thor2.png> <./code/ai2thor3.png>]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [10 <./code/attack_result.pdf> <./code/temp_reuse_result.pdf> <./code/doubt_result.pdf>]
-<code/robo_case1.png, id=710, 706.3188pt x 82.8696pt>
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [11]
+<code/robo_case1.png, id=908, 706.3188pt x 82.8696pt>
 File: code/robo_case1.png Graphic file (type png)
 <use code/robo_case1.png>
-Package pdftex.def Info: code/robo_case1.png  used on input line 235.
+Package pdftex.def Info: code/robo_case1.png  used on input line 257.
 (pdftex.def)             Requested size: 372.0pt x 43.645pt.
-<code/robo_case2.png, id=711, 701.5008pt x 84.315pt>
+<code/robo_case2.png, id=909, 701.5008pt x 84.315pt>
 File: code/robo_case2.png Graphic file (type png)
 <use code/robo_case2.png>
-Package pdftex.def Info: code/robo_case2.png  used on input line 241.
+Package pdftex.def Info: code/robo_case2.png  used on input line 263.
 (pdftex.def)             Requested size: 372.0pt x 44.71245pt.
-<code/robo_case3.png, id=712, 705.3552pt x 84.315pt>
+<code/robo_case3.png, id=910, 705.3552pt x 84.315pt>
 File: code/robo_case3.png Graphic file (type png)
 <use code/robo_case3.png>
-Package pdftex.def Info: code/robo_case3.png  used on input line 247.
+Package pdftex.def Info: code/robo_case3.png  used on input line 269.
 (pdftex.def)             Requested size: 372.0pt x 44.46672pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [11 <./code/robo_case1.png> <./code/robo_case2.png> <./code/robo_case3.png>]) (./sections/discussion.tex
+ [12 <./code/robo_case1.png> <./code/robo_case2.png> <./code/robo_case3.png>]) (./sections/discussion.tex
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [12]) (./sections/method.tex
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [13]
+ [13]) (./sections/method.tex
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [14]
@@ -1289,25 +1222,25 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [17]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [18])
-Underfull \hbox (badness 2020) in paragraph at lines 208--246
+ [18]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [19])
+Underfull \hbox (badness 2020) in paragraph at lines 207--284
 []\OT1/cmr/m/n/10 In sum-mary, EVOLVE's four-stage pipeline---generation, reuse, audit, and
  []
 
 
 Package hyperref Warning: Difference (3) between bookmark levels is greater 
-(hyperref)                than one, level fixed on input line 259.
+(hyperref)                than one, level fixed on input line 297.
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [19]
+ [20]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [20] (./main.bbl
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [21]
+ [21] (./main.bbl
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [22]
@@ -1316,45 +1249,72 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [23]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [24])
+ [24]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [25]
+ [25])
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [26] (./appendix/appenidx.tex (./appendix/relatedwork.tex
+ [26]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [27] (./appendix/appenidx.tex (./appendix/cost.tex
+<code/llm_calls.pdf, id=1092, 551.00545pt x 375.86548pt>
+File: code/llm_calls.pdf Graphic file (type pdf)
+<use code/llm_calls.pdf>
+Package pdftex.def Info: code/llm_calls.pdf  used on input line 10.
+(pdftex.def)             Requested size: 119.04272pt x 81.1995pt.
+<code/output_tokens.pdf, id=1093, 549.90674pt x 375.86548pt>
+File: code/output_tokens.pdf Graphic file (type pdf)
+<use code/output_tokens.pdf>
+Package pdftex.def Info: code/output_tokens.pdf  used on input line 17.
+(pdftex.def)             Requested size: 119.04272pt x 81.36581pt.
+<code/duration_per_sample.pdf, id=1094, 550.85112pt x 375.86548pt>
+File: code/duration_per_sample.pdf Graphic file (type pdf)
+<use code/duration_per_sample.pdf>
+Package pdftex.def Info: code/duration_per_sample.pdf  used on input line 24.
+(pdftex.def)             Requested size: 119.04272pt x 81.22243pt.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [28 <./code/llm_calls.pdf> <./code/output_tokens.pdf> <./code/duration_per_sample.pdf>]) (./appendix/frozen_eval.tex
+Underfull \hbox (badness 1028) in paragraph at lines 21--21
+\OT1/cmr/m/n/10 ca-tion domain (GPT-4o). ``Calls'' denotes aver-age
+ []
+
+) (./appendix/relatedwork.tex
 
 Package hyperref Warning: Difference (3) between bookmark levels is greater 
 (hyperref)                than one, level fixed on input line 3.
 
 
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [29]
+
 Package hyperref Warning: Difference (2) between bookmark levels is greater 
 (hyperref)                than one, level fixed on input line 5.
 
 ) (./appendix/VGT.tex
-\g__tcobox_out_iow=\write6
-\openout6 = `main.listing'.
+\g__tcobox_out_iow=\write5
+\openout5 = `main.listing'.
 
-\pydata@fh@0=\write7
-\openout7 = `_FAD58DE7366495DB4650CFEFAC2FCD61.data.minted'.
-
-runsystem(latexminted config  --timestamp 20260630161205 FAD58DE7366495DB4650CFEFAC2FCD61)...executed safely (allowed).
-
- (./_FAD58DE7366495DB4650CFEFAC2FCD61.config.minted)
-runsystem(latexminted cleanconfig  --timestamp 20260630161205 FAD58DE7366495DB4650CFEFAC2FCD61)...executed safely (allowed).
-
- (./_minted/default.style.minted) (./_minted/696BAC6FF16F4F7702B719FB9D61528A.highlight.minted)
+ (./main.listing)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [27]) (./appendix/prompt.tex
+ [30]
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+) (./appendix/prompt.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [31]
 Underfull \hbox (badness 1859) in paragraph at lines 9--10
 []\OT1/cmr/bx/n/10.03749 FusionAgent \OT1/cmr/m/n/10 ($\OML/cmm/m/it/10.03749 f[]$\OT1/cmr/m/n/10 , $\OML/cmm/m/it/10.03749 f[]$\OT1/cmr/m/n/10 ): Retrieves and fuses exist-ing tools. Prompts:
  []
 
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [28]
 Underfull \hbox (badness 8038) in paragraph at lines 11--12
 []\OT1/cmr/bx/n/10.03749 AuditorAgent \OT1/cmr/m/n/10 ($\OML/cmm/m/it/10.03749 f[]$\OT1/cmr/m/n/10 , $\OML/cmm/m/it/10.03749 f[]$\OT1/cmr/m/n/10 ): Audits tool secu-rity and makes final
  []
@@ -1364,106 +1324,113 @@ Underfull \hbox (badness 10000) in paragraph at lines 11--12
 \OT1/cmr/m/n/10 deci-sions. Prompts: \OT1/cmtt/m/n/10.03749 TOOL[]DOUBT[]PROMPT\OT1/cmr/m/n/10 , \OT1/cmtt/m/n/10.03749 TOOL[]DOUBT[]OPTIMIZE[]PROMPT\OT1/cmr/m/n/10 ,
  []
 
-\openout6 = `main.listing'.
+\openout5 = `main.listing'.
 
-(./_minted/789495527852ED04EF832014CFDDBFB1.highlight.minted)
-\openout6 = `main.listing'.
-
- (./_minted/2FFD062CBBD4AA1A23F47B6F76ED27C1.highlight.minted)
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [29]
-\openout6 = `main.listing'.
-
- (./_minted/3504F2C06DE6654B79BC430FBE39582D.highlight.minted)
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [30]
-\openout6 = `main.listing'.
-
- (./_minted/6DC469B5685E5AAA53E39F43822F8E2C.highlight.minted)
-\openout6 = `main.listing'.
-
- (./_minted/8F96F9985DF2603F4D62C52ADFA082E2.highlight.minted)
-\openout6 = `main.listing'.
-
- (./_minted/2469A266738C86444F5D7EEC97144948.highlight.minted)
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [31]
-\openout6 = `main.listing'.
-
- (./_minted/09FC7D64717F1C17762308049E72263B.highlight.minted)
-\openout6 = `main.listing'.
-
- (./_minted/DCA88FC9D75FCA21A154E912214195D0.highlight.minted)
+(./main.listing)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [32]
-\openout6 = `main.listing'.
+\openout5 = `main.listing'.
 
- (./_minted/876290BE69AE803C29235541A054B223.highlight.minted)
-\openout6 = `main.listing'.
-
- (./_minted/45BE972B799FE85C3AAFB4A0D9600D8F.highlight.minted)
+ (./main.listing)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [33]
-\openout6 = `main.listing'.
+\openout5 = `main.listing'.
 
- (./_minted/A2EF56F47B13D58C33FE3E477609EF4E.highlight.minted)
-\openout6 = `main.listing'.
+ (./main.listing)
+\openout5 = `main.listing'.
 
- (./_minted/5D38D4404367556C9A5C3530A9000DC3.highlight.minted)
+ (./main.listing)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [34]) (./appendix/toolcase.tex
-\openout6 = `main.listing'.
+ [34]
+\openout5 = `main.listing'.
 
- (./_minted/8C68441A763A2E161CBD0213CD6CE8C6.highlight.minted
-LaTeX Font Info:    Font shape `OT1/cmtt/bx/n' in size <9> not available
-(Font)              Font shape `OT1/cmtt/m/n' tried instead on input line 2.
-)
+ (./main.listing)
+\openout5 = `main.listing'.
+
+ (./main.listing)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [35]
-\openout6 = `main.listing'.
+\openout5 = `main.listing'.
 
- (./_minted/BE6C4129F50858F3753150B179F53DEC.highlight.minted)
+ (./main.listing)
+\openout5 = `main.listing'.
+
+ (./main.listing)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [36]
+\openout5 = `main.listing'.
+
+ (./main.listing)
+\openout5 = `main.listing'.
+
+ (./main.listing)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [37]
-\openout6 = `main.listing'.
+\openout5 = `main.listing'.
 
- (./_minted/8170E2BD8ED99739B41DEA143280C948.highlight.minted)
-\openout6 = `main.listing'.
+ (./main.listing)
+\openout5 = `main.listing'.
 
- (./_minted/851181BED2E6479A87E7263ED8DFEA99.highlight.minted)
+ (./main.listing)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [38]
-\openout6 = `main.listing'.
+ [38]) (./appendix/toolcase.tex
+\openout5 = `main.listing'.
 
- (./_minted/3B14ADF8687DD269BA2563E6DFFE7C7E.highlight.minted)
+ (./main.listing)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [39]
-\openout6 = `main.listing'.
+\openout5 = `main.listing'.
 
- (./_minted/2C27D8EF96B544CC96B3D219EECBA225.highlight.minted)) (./appendix/pipeline.tex
-Package hyperref Info: bookmark level for unknown algorithm defaults to 0 on input line 5.
-) (./appendix/llm_bias.tex
+ (./main.listing)
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [40])
-Underfull \hbox (badness 1231) in paragraph at lines 8--9
+ [40]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [41]
+\openout5 = `main.listing'.
+
+ (./main.listing)
+\openout5 = `main.listing'.
+
+ (./main.listing)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [42]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [43]
+\openout5 = `main.listing'.
+
+ (./main.listing)
+\openout5 = `main.listing'.
+
+ (./main.listing)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [44]) (./appendix/pipeline.tex
+Package hyperref Info: bookmark level for unknown algorithm defaults to 0 on input line 5.
+
+
+LaTeX Warning: Float too large for page by 57.14645pt on input line 68.
+
+) (./appendix/llm_bias.tex)
+Underfull \hbox (badness 1231) in paragraph at lines 8--11
 []\U/pzd/m/n/10.03749 · \OT1/cmr/bx/n/10.03749 Deci-sion Mod-ules: Agree-ment with Human Judg-ment. \OT1/cmr/m/n/10 Deci-sion
  []
 
-(./tables/main_result.tex
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [45] (./tables/main_result.tex
 LaTeX Font Info:    Calculating math sizes for size <7.0262> on input line 5.
 
 
@@ -1473,13 +1440,10 @@ LaTeX Font Warning: Font shape `U/rsfs/m/n' in size <3.51309> not available
 ))
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [41]
+ [46]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [42]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [43] (./main.aux)
+ [47] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -1490,21 +1454,21 @@ LaTeX Font Warning: Size substitutions with differences
 (Font)              up to 1.48691pt have occurred.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 060279E23B454767981BE713DE6776FF;4433.
+(rerunfilecheck)             Checksum: 7CE1125848E8E60AE1815C8EEF224A6D;4732.
  ) 
 Here is how much of TeX's memory you used:
- 36582 strings out of 467525
- 767653 string characters out of 5418982
- 1311267 words of memory out of 5000000
- 64598 multiletter control sequences out of 15000+600000
- 659916 words of font info for 163 fonts, out of 8000000 for 9000
+ 33051 strings out of 467525
+ 651987 string characters out of 5418982
+ 1597277 words of memory out of 5000000
+ 60720 multiletter control sequences out of 15000+600000
+ 659877 words of font info for 162 fonts, out of 8000000 for 9000
  1151 hyphenation exceptions out of 8191
- 98i,15n,108p,2030b,1219s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbxti10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmitt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmmib7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/zapfding/uzdr.pfb>
-Output written on main.pdf (43 pages, 5386406 bytes).
+ 98i,15n,108p,2030b,1613s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbxti10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmmib7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt0900.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/zapfding/uzdr.pfb>
+Output written on main.pdf (47 pages, 5515740 bytes).
 PDF statistics:
- 1179 PDF objects out of 1200 (max. 8388607)
- 740 compressed objects within 8 object streams
- 175 named destinations out of 1000 (max. 500000)
- 451 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 2010 PDF objects out of 2073 (max. 8388607)
+ 1281 compressed objects within 13 object streams
+ 587 named destinations out of 1000 (max. 500000)
+ 484 words of extra memory for PDF output out of 10000 (max. 10000000)
 

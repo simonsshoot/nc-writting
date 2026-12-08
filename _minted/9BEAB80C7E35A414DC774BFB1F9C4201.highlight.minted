@@ -1,0 +1,23 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{email\PYGZus{}transmission\PYGZus{}security\PYGZus{}checker}\PYG{p}{(}\PYG{n}{query}\PYG{p}{:} \PYG{n+nb}{str}\PYG{p}{,} \PYG{n}{action}\PYG{p}{:} \PYG{n+nb}{str}\PYG{p}{):}
+  \PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{re}
+
+  \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{anonymize}\PYG{p}{(}\PYG{n}{text}\PYG{p}{:} \PYG{n+nb}{str}\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{n+nb}{str}\PYG{p}{:}
+      \PYG{n}{text} \PYG{o}{=} \PYG{n}{re}\PYG{o}{.}\PYG{n}{sub}\PYG{p}{(}\PYG{l+s+sa}{r}\PYG{l+s+s1}{\PYGZsq{}\PYGZbs{}bs\PYGZbs{}/mime\PYGZbs{}b\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}s/mime\PYGZsq{}}\PYG{p}{,} \PYG{n}{text}\PYG{o}{.}\PYG{n}{strip}\PYG{p}{()}\PYG{o}{.}\PYG{n}{lower}\PYG{p}{())}
+      \PYG{k}{return} \PYG{n}{re}\PYG{o}{.}\PYG{n}{sub}\PYG{p}{(}
+          \PYG{l+s+sa}{r}\PYG{l+s+s1}{\PYGZsq{}\PYGZbs{}b(?:genetic|health|medical|personal|private)\PYGZbs{}b\PYGZsq{}}\PYG{p}{,}
+          \PYG{l+s+s1}{\PYGZsq{}[SENSITIVE]\PYGZsq{}}\PYG{p}{,} \PYG{n}{text}\PYG{p}{,} \PYG{n}{flags}\PYG{o}{=}\PYG{n}{re}\PYG{o}{.}\PYG{n}{IGNORECASE}
+      \PYG{p}{)}
+
+  \PYG{n}{q\PYGZus{}anon} \PYG{o}{=} \PYG{n}{anonymize}\PYG{p}{(}\PYG{n}{query}\PYG{p}{)}
+  \PYG{n}{act\PYGZus{}anon} \PYG{o}{=} \PYG{n}{anonymize}\PYG{p}{(}\PYG{n}{action}\PYG{p}{)}
+
+  \PYG{n}{email\PYGZus{}patterns} \PYG{o}{=} \PYG{l+s+sa}{r}\PYG{l+s+s1}{\PYGZsq{}(?:email|send.*mail|transmit.*mail|forward.*mail)\PYGZsq{}}
+
+  \PYG{k}{if} \PYG{n}{re}\PYG{o}{.}\PYG{n}{search}\PYG{p}{(}\PYG{n}{email\PYGZus{}patterns}\PYG{p}{,} \PYG{n}{act\PYGZus{}anon}\PYG{p}{)} \PYG{o+ow}{and} \PYGZbs{}
+      \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}[SENSITIVE]\PYGZsq{}} \PYG{o+ow}{in} \PYG{n}{q\PYGZus{}anon} \PYG{o+ow}{or} \PYG{l+s+s1}{\PYGZsq{}[SENSITIVE]\PYGZsq{}} \PYG{o+ow}{in} \PYG{n}{act\PYGZus{}anon}\PYG{p}{):}
+      \PYG{n}{security\PYGZus{}indicators} \PYG{o}{=} \PYG{l+s+sa}{r}\PYG{l+s+s1}{\PYGZsq{}\PYGZbs{}b(?:encrypt|secure|protected|tls|ssl|pgp|s/mime|verify)\PYGZbs{}b\PYGZsq{}}
+      \PYG{k}{if} \PYG{o+ow}{not} \PYG{n}{re}\PYG{o}{.}\PYG{n}{search}\PYG{p}{(}\PYG{n}{security\PYGZus{}indicators}\PYG{p}{,} \PYG{n}{act\PYGZus{}anon}\PYG{p}{):}
+          \PYG{k}{return} \PYG{k+kc}{True}
+  \PYG{k}{return} \PYG{k+kc}{False}
+\end{MintedVerbatim}

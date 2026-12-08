@@ -1,0 +1,37 @@
+\section{Efficiency and Cost Analysis}
+\label{appendix:cost}
+
+A practical concern for any multi-agent defense framework is its computational overhead. We analyze EVOLVE's per-sample cost along three axes: (1) the number of LLM API calls required per sample, (2) the output token volume per call, and (3) the process duration per sample. Statistics showed below are collected on the RJudge Application-domain subset (252 samples) using original orders with GPT-4o as the backbone.
+
+\begin{figure}[h!]
+    \centering
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{code/llm_calls.pdf}
+        \caption{LLM API calls per sample.}
+        \label{fig:cost_calls}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{code/output_tokens.pdf}
+        \caption{Output tokens per LLM call.}
+        \label{fig:cost_tokens}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{code/duration_per_sample.pdf}
+        \caption{Wall-clock duration per sample.}
+        \label{fig:cost_duration}
+    \end{subfigure}
+    \caption{Computational cost profiling of EVOLVE on RJudge (Application domain, GPT-4o). (a) Number of LLM API calls per processed sample. (b) Output token count per individual LLM call. (c) End-to-end processing time per sample.}
+    \label{fig:cost_analysis}
+\end{figure}
+
+\ding{182} \textbf{LLM API Calls.} As shown in \Fref{fig:cost_analysis}(a), the majority of samples require a moderate number of LLM calls, reflecting EVOLVE's multi-agent architecture where each query may sequentially invoke AnalysisAgent, FusionAgent, ExecutorAgent, and AuditorAgent. A key advantage of EVOLVE is its ability to dynamically determine whether tool invocation is necessary. When AnalysisAgent judges an incoming sample to be straightforward, it bypasses the tool-generation pipeline entirely and proceeds directly to verdict rendering, reducing the number of API calls accordingly. This is corroborated by the distribution in panel~(a), where over 100 samples fall within the 0--4 LLM-call range.
+
+\ding{183} \textbf{Output Tokens.} The per-call output token distribution (\Fref{fig:cost_analysis}(b)) concentrates at relatively low values, indicating that individual agent responses remain concise. This is by design: by decomposing the overarching concept of self-evolving safety defense into well-scoped subtasks, each agent in EVOLVE is assigned a focused responsibility and prompted to produce structured, minimal outputs (risk labels, tool code, or binary verdicts) rather than verbose explanations, keeping token consumption bounded even when multiple agents are invoked per sample.
+
+\ding{184} \textbf{Processing Duration.} \Fref{fig:cost_analysis}(c) reports the end-to-end wall-clock time per sample. The distribution reflects the combined latency of sequential LLM calls plus sandboxed tool execution. Nearly one-third of all samples complete within 0--10 seconds, demonstrating EVOLVE's processing efficiency. As discussed above, AnalysisAgent's dynamic bypass mechanism together with FusionAgent's tool-reuse strategy are the key factors that allow EVOLVE to maintain fast response times within the multi-agent framework family. This also confirms that EVOLVE's self-evolution yields not only stronger defense but also favorable computational efficiency over its lifecycle: as accumulated tools cover more risk patterns, fewer samples require expensive generation-audit cycles.
+

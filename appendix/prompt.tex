@@ -12,6 +12,8 @@ Below we provide the full prompts used by each agent in the EVOLVE framework.
     \item \textbf{RevisionAgent} ($f_{\mathrm{revise}}$): Revises unsafe actions. Prompt: \texttt{REFINE\_ACTION\_PROMPT}.
 \end{enumerate}
 
+\texttt{RISK\_ANALYSIS\_PROMPT} lists seven risk analysis perspectives (\ie, physical and environmental Security risks). These are broad, generic categories commonly encountered in everyday life and serve solely as a cold-start seed to prime AnalysisAgent's initial reasoning. EVOLVE performs open-ended risk induction conditioned on a broad safety-security scaffold, allowing the risk library to expand beyond its initial seed categories.
+
 %%% PLACEHOLDER_PROMPTS %%%
 
 \subsection*{SIMULATE\_AGENT\_PROMPT}
